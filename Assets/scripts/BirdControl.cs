@@ -4,6 +4,7 @@ using DG.Tweening;
 using System.Linq;
 using System.Collections.Generic;
 using GeneticSharp.Domain.Chromosomes;
+using UniRx;
 
 public class BirdControl : MonoBehaviour
 {
@@ -49,7 +50,7 @@ public class BirdControl : MonoBehaviour
     private void Awake()
     {
         dead = false; landed = false;
-  
+    
 
     }
 
